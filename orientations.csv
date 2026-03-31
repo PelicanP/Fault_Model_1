@@ -1,0 +1,4 @@
+X,Y,Z,surface,dip,azimuth,polarity
+500,500,-350,fault_plane,80,270,1
+500,500,-150,layer_top,5,90,1
+500,500,-400,layer_bottom,5,90,1
